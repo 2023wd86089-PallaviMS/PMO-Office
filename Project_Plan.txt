@@ -1,0 +1,16 @@
+PROJECT PLAN
+
+Project Name: PMO Office
+
+Objective:
+To manage project activities and track development progress.
+
+Tasks:
+1. Requirement Analysis
+2. Backend Development using Java
+3. Frontend Development using JavaScript
+4. Testing and Deployment
+
+Team Size: 4
+
+Project Status: In Progress
